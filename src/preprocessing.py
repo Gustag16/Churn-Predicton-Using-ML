@@ -24,9 +24,10 @@ RANDOM_STATE = 42
 TARGET_COL = "Churned"
 COLS_TO_DROP = ["City"]  # Alta cardinalidade: prejudica árvores e distâncias
 
-RAW_DATA_PATH = Path("data/raw/ecommerce_churn.csv")
-PROCESSED_DIR = Path("data/processed")
-MODELS_DIR = Path("models")
+BASE_DIR = Path(__file__).resolve().parent.parent
+PROCESSED_DIR = BASE_DIR / "data/processed"
+RAW_DATA_PATH = BASE_DIR / "data/raw/ecommerce_churn.csv"
+MODELS_DIR = BASE_DIR / "models"
 
 
 def inspecionar_base(df: pd.DataFrame) -> None:
