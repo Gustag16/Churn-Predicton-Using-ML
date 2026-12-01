@@ -1,0 +1,4 @@
+Dataset,Total_Registros,Total_Variaveis,Registros_Com_Outlier,Registros_Sem_Outlier,Percentual_Registros_Com_Outlier
+Treinamento,25000,20,6928,18072,27.711999999999996
+Validacao,12500,20,3477,9023,27.816000000000003
+Teste,12500,20,3466,9034,27.728

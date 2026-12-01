@@ -1,0 +1,4 @@
+conjunto,registros,churn_0,churn_1,taxa_churn
+train,25000,17775,7225,0.289
+val,12500,8888,3612,0.28896
+test,12500,8887,3613,0.28904
