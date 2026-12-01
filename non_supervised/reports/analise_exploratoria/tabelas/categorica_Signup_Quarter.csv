@@ -1,0 +1,5 @@
+Categoria,Quantidade,Taxa_Churn,Variavel
+Q1,12453,0.29318236569501327,Signup_Quarter
+Q2,12521,0.2967015414104305,Signup_Quarter
+Q3,12558,0.2842809364548495,Signup_Quarter
+Q4,12468,0.28184151427654797,Signup_Quarter
