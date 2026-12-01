@@ -1,0 +1,12 @@
+{
+    "experimento": "C_features_comportamentais",
+    "exp_label": "Exp C (Comportamental)",
+    "quantidade_features": 14,
+    "melhor_k": 2,
+    "silhouette_treino": 0.9619741243387583,
+    "silhouette_teste": 0.9732055044671845,
+    "davies_bouldin_teste": 0.14996187992267826,
+    "calinski_harabasz_teste": 14538.421164155969,
+    "ari_media": 1.0,
+    "ari_std": 0.0
+}
