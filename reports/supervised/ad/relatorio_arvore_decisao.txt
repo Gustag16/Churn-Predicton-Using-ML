@@ -1,0 +1,29 @@
+=================================================================
+1) ÁRVORE SEM LIMITE (DIAGNÓSTICO DE OVERFITTING)
+Profundidade: 39 | Folhas: 2119
+Treino    -> Acurácia: 1.0000 | F1 (Churn=1): 1.0000
+Validação -> Acurácia: 0.8379 | F1 (Churn=1): 0.7247
+
+=================================================================
+2) PRÉ-PODA (AJUSTE DE max_depth NA VALIDAÇÃO)
+Melhor max_depth = 10 (442 folhas) -> Val Acurácia: 0.8784 | Val F1: 0.7753
+
+=================================================================
+3) PÓS-PODA CART (AJUSTE DE ccp_alpha NA VALIDAÇÃO)
+Melhor ccp_alpha = 0.000218 (prof=12, 131 folhas) -> Val Acurácia: 0.8842 | Val F1: 0.7855
+
+=================================================================
+4) AVALIAÇÃO FINAL NO TESTE — Vencedor: Pós-poda (ccp_alpha=0.000218)
+Profundidade final: 12 | Folhas: 131
+Tempo de predição (12.500 clientes): 3.56 ms
+
+Relatório de Classificação (Teste):
+              precision    recall  f1-score   support
+
+   Ativo (0)     0.9000    0.9482    0.9235      8887
+ Churned (1)     0.8534    0.7409    0.7932      3613
+
+    accuracy                         0.8883     12500
+   macro avg     0.8767    0.8446    0.8583     12500
+weighted avg     0.8865    0.8883    0.8858     12500
+
