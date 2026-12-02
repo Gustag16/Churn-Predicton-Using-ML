@@ -1,0 +1,522 @@
+======================================================================
+RELATORIO DE ANALISE DE OUTLIERS
+Metodo: Intervalo Interquartil (IQR)
+Fator IQR: 1.5
+======================================================================
+
+Os limites foram calculados exclusivamente com o conjunto de treinamento.
+Os mesmos limites foram aplicados à validação e ao teste.
+
+----------------------------------------------------------------------
+CONJUNTO: Treinamento
+----------------------------------------------------------------------
+Total de registros: 25000
+Variaveis analisadas: 20
+Registros com outliers: 6899
+Registros sem outliers: 18101
+Percentual de registros com outliers: 27.60%
+
+Outliers por variavel:
+
+Age:
+  Limite inferior: 7.5000
+  Limite superior: 67.5000
+  Outliers inferiores: 0
+  Outliers superiores: 145
+  Total: 145
+  Percentual: 0.58%
+
+Membership_Years:
+  Limite inferior: -2.5000
+  Limite superior: 7.9000
+  Outliers inferiores: 0
+  Outliers superiores: 774
+  Total: 774
+  Percentual: 3.10%
+
+Login_Frequency:
+  Limite inferior: -10.5000
+  Limite superior: 33.5000
+  Outliers inferiores: 0
+  Outliers superiores: 144
+  Total: 144
+  Percentual: 0.58%
+
+Session_Duration_Avg:
+  Limite inferior: -0.7500
+  Limite superior: 54.8500
+  Outliers inferiores: 0
+  Outliers superiores: 251
+  Total: 251
+  Percentual: 1.00%
+
+Pages_Per_Session:
+  Limite inferior: -1.1000
+  Limite superior: 18.1000
+  Outliers inferiores: 0
+  Outliers superiores: 246
+  Total: 246
+  Percentual: 0.98%
+
+Cart_Abandonment_Rate:
+  Limite inferior: 13.2000
+  Limite superior: 102.0000
+  Outliers inferiores: 148
+  Outliers superiores: 0
+  Total: 148
+  Percentual: 0.59%
+
+Wishlist_Items:
+  Limite inferior: -4.0000
+  Limite superior: 12.0000
+  Outliers inferiores: 0
+  Outliers superiores: 411
+  Total: 411
+  Percentual: 1.64%
+
+Total_Purchases:
+  Limite inferior: -5.3500
+  Limite superior: 30.2500
+  Outliers inferiores: 0
+  Outliers superiores: 289
+  Total: 289
+  Percentual: 1.16%
+
+Average_Order_Value:
+  Limite inferior: 0.7150
+  Limite superior: 230.6750
+  Outliers inferiores: 0
+  Outliers superiores: 498
+  Total: 498
+  Percentual: 1.99%
+
+Days_Since_Last_Purchase:
+  Limite inferior: -36.0000
+  Limite superior: 84.0000
+  Outliers inferiores: 0
+  Outliers superiores: 1372
+  Total: 1372
+  Percentual: 5.49%
+
+Discount_Usage_Rate:
+  Limite inferior: -17.6500
+  Limite superior: 99.5500
+  Outliers inferiores: 0
+  Outliers superiores: 110
+  Total: 110
+  Percentual: 0.44%
+
+Returns_Rate:
+  Limite inferior: -5.1500
+  Limite superior: 16.8500
+  Outliers inferiores: 0
+  Outliers superiores: 929
+  Total: 929
+  Percentual: 3.72%
+
+Email_Open_Rate:
+  Limite inferior: -18.2125
+  Limite superior: 58.2875
+  Outliers inferiores: 0
+  Outliers superiores: 204
+  Total: 204
+  Percentual: 0.82%
+
+Customer_Service_Calls:
+  Limite inferior: -0.5000
+  Limite superior: 11.5000
+  Outliers inferiores: 0
+  Outliers superiores: 598
+  Total: 598
+  Percentual: 2.39%
+
+Product_Reviews_Written:
+  Limite inferior: -3.5000
+  Limite superior: 8.5000
+  Outliers inferiores: 0
+  Outliers superiores: 564
+  Total: 564
+  Percentual: 2.26%
+
+Social_Media_Engagement_Score:
+  Limite inferior: -22.5000
+  Limite superior: 78.3000
+  Outliers inferiores: 0
+  Outliers superiores: 357
+  Total: 357
+  Percentual: 1.43%
+
+Mobile_App_Usage:
+  Limite inferior: -3.5000
+  Limite superior: 41.3000
+  Outliers inferiores: 0
+  Outliers superiores: 378
+  Total: 378
+  Percentual: 1.51%
+
+Payment_Method_Diversity:
+  Limite inferior: 0.5000
+  Limite superior: 4.5000
+  Outliers inferiores: 0
+  Outliers superiores: 1216
+  Total: 1216
+  Percentual: 4.86%
+
+Lifetime_Value:
+  Limite inferior: -846.3813
+  Limite superior: 3499.6888
+  Outliers inferiores: 0
+  Outliers superiores: 847
+  Total: 847
+  Percentual: 3.39%
+
+Credit_Balance:
+  Limite inferior: -1101.3750
+  Limite superior: 4931.6250
+  Outliers inferiores: 0
+  Outliers superiores: 282
+  Total: 282
+  Percentual: 1.13%
+
+----------------------------------------------------------------------
+CONJUNTO: Validacao
+----------------------------------------------------------------------
+Total de registros: 12500
+Variaveis analisadas: 20
+Registros com outliers: 3463
+Registros sem outliers: 9037
+Percentual de registros com outliers: 27.70%
+
+Outliers por variavel:
+
+Age:
+  Limite inferior: 7.5000
+  Limite superior: 67.5000
+  Outliers inferiores: 0
+  Outliers superiores: 70
+  Total: 70
+  Percentual: 0.56%
+
+Membership_Years:
+  Limite inferior: -2.5000
+  Limite superior: 7.9000
+  Outliers inferiores: 0
+  Outliers superiores: 420
+  Total: 420
+  Percentual: 3.36%
+
+Login_Frequency:
+  Limite inferior: -10.5000
+  Limite superior: 33.5000
+  Outliers inferiores: 0
+  Outliers superiores: 94
+  Total: 94
+  Percentual: 0.75%
+
+Session_Duration_Avg:
+  Limite inferior: -0.7500
+  Limite superior: 54.8500
+  Outliers inferiores: 0
+  Outliers superiores: 146
+  Total: 146
+  Percentual: 1.17%
+
+Pages_Per_Session:
+  Limite inferior: -1.1000
+  Limite superior: 18.1000
+  Outliers inferiores: 0
+  Outliers superiores: 153
+  Total: 153
+  Percentual: 1.22%
+
+Cart_Abandonment_Rate:
+  Limite inferior: 13.2000
+  Limite superior: 102.0000
+  Outliers inferiores: 80
+  Outliers superiores: 0
+  Total: 80
+  Percentual: 0.64%
+
+Wishlist_Items:
+  Limite inferior: -4.0000
+  Limite superior: 12.0000
+  Outliers inferiores: 0
+  Outliers superiores: 236
+  Total: 236
+  Percentual: 1.89%
+
+Total_Purchases:
+  Limite inferior: -5.3500
+  Limite superior: 30.2500
+  Outliers inferiores: 0
+  Outliers superiores: 170
+  Total: 170
+  Percentual: 1.36%
+
+Average_Order_Value:
+  Limite inferior: 0.7150
+  Limite superior: 230.6750
+  Outliers inferiores: 0
+  Outliers superiores: 233
+  Total: 233
+  Percentual: 1.86%
+
+Days_Since_Last_Purchase:
+  Limite inferior: -36.0000
+  Limite superior: 84.0000
+  Outliers inferiores: 0
+  Outliers superiores: 694
+  Total: 694
+  Percentual: 5.55%
+
+Discount_Usage_Rate:
+  Limite inferior: -17.6500
+  Limite superior: 99.5500
+  Outliers inferiores: 0
+  Outliers superiores: 63
+  Total: 63
+  Percentual: 0.50%
+
+Returns_Rate:
+  Limite inferior: -5.1500
+  Limite superior: 16.8500
+  Outliers inferiores: 0
+  Outliers superiores: 440
+  Total: 440
+  Percentual: 3.52%
+
+Email_Open_Rate:
+  Limite inferior: -18.2125
+  Limite superior: 58.2875
+  Outliers inferiores: 0
+  Outliers superiores: 110
+  Total: 110
+  Percentual: 0.88%
+
+Customer_Service_Calls:
+  Limite inferior: -0.5000
+  Limite superior: 11.5000
+  Outliers inferiores: 0
+  Outliers superiores: 294
+  Total: 294
+  Percentual: 2.35%
+
+Product_Reviews_Written:
+  Limite inferior: -3.5000
+  Limite superior: 8.5000
+  Outliers inferiores: 0
+  Outliers superiores: 271
+  Total: 271
+  Percentual: 2.17%
+
+Social_Media_Engagement_Score:
+  Limite inferior: -22.5000
+  Limite superior: 78.3000
+  Outliers inferiores: 0
+  Outliers superiores: 192
+  Total: 192
+  Percentual: 1.54%
+
+Mobile_App_Usage:
+  Limite inferior: -3.5000
+  Limite superior: 41.3000
+  Outliers inferiores: 0
+  Outliers superiores: 208
+  Total: 208
+  Percentual: 1.66%
+
+Payment_Method_Diversity:
+  Limite inferior: 0.5000
+  Limite superior: 4.5000
+  Outliers inferiores: 0
+  Outliers superiores: 582
+  Total: 582
+  Percentual: 4.66%
+
+Lifetime_Value:
+  Limite inferior: -846.3813
+  Limite superior: 3499.6888
+  Outliers inferiores: 0
+  Outliers superiores: 425
+  Total: 425
+  Percentual: 3.40%
+
+Credit_Balance:
+  Limite inferior: -1101.3750
+  Limite superior: 4931.6250
+  Outliers inferiores: 0
+  Outliers superiores: 137
+  Total: 137
+  Percentual: 1.10%
+
+----------------------------------------------------------------------
+CONJUNTO: Teste
+----------------------------------------------------------------------
+Total de registros: 12500
+Variaveis analisadas: 20
+Registros com outliers: 3453
+Registros sem outliers: 9047
+Percentual de registros com outliers: 27.62%
+
+Outliers por variavel:
+
+Age:
+  Limite inferior: 7.5000
+  Limite superior: 67.5000
+  Outliers inferiores: 0
+  Outliers superiores: 70
+  Total: 70
+  Percentual: 0.56%
+
+Membership_Years:
+  Limite inferior: -2.5000
+  Limite superior: 7.9000
+  Outliers inferiores: 0
+  Outliers superiores: 387
+  Total: 387
+  Percentual: 3.10%
+
+Login_Frequency:
+  Limite inferior: -10.5000
+  Limite superior: 33.5000
+  Outliers inferiores: 0
+  Outliers superiores: 71
+  Total: 71
+  Percentual: 0.57%
+
+Session_Duration_Avg:
+  Limite inferior: -0.7500
+  Limite superior: 54.8500
+  Outliers inferiores: 0
+  Outliers superiores: 120
+  Total: 120
+  Percentual: 0.96%
+
+Pages_Per_Session:
+  Limite inferior: -1.1000
+  Limite superior: 18.1000
+  Outliers inferiores: 0
+  Outliers superiores: 114
+  Total: 114
+  Percentual: 0.91%
+
+Cart_Abandonment_Rate:
+  Limite inferior: 13.2000
+  Limite superior: 102.0000
+  Outliers inferiores: 75
+  Outliers superiores: 0
+  Total: 75
+  Percentual: 0.60%
+
+Wishlist_Items:
+  Limite inferior: -4.0000
+  Limite superior: 12.0000
+  Outliers inferiores: 0
+  Outliers superiores: 211
+  Total: 211
+  Percentual: 1.69%
+
+Total_Purchases:
+  Limite inferior: -5.3500
+  Limite superior: 30.2500
+  Outliers inferiores: 0
+  Outliers superiores: 145
+  Total: 145
+  Percentual: 1.16%
+
+Average_Order_Value:
+  Limite inferior: 0.7150
+  Limite superior: 230.6750
+  Outliers inferiores: 0
+  Outliers superiores: 269
+  Total: 269
+  Percentual: 2.15%
+
+Days_Since_Last_Purchase:
+  Limite inferior: -36.0000
+  Limite superior: 84.0000
+  Outliers inferiores: 0
+  Outliers superiores: 661
+  Total: 661
+  Percentual: 5.29%
+
+Discount_Usage_Rate:
+  Limite inferior: -17.6500
+  Limite superior: 99.5500
+  Outliers inferiores: 0
+  Outliers superiores: 48
+  Total: 48
+  Percentual: 0.38%
+
+Returns_Rate:
+  Limite inferior: -5.1500
+  Limite superior: 16.8500
+  Outliers inferiores: 0
+  Outliers superiores: 453
+  Total: 453
+  Percentual: 3.62%
+
+Email_Open_Rate:
+  Limite inferior: -18.2125
+  Limite superior: 58.2875
+  Outliers inferiores: 0
+  Outliers superiores: 94
+  Total: 94
+  Percentual: 0.75%
+
+Customer_Service_Calls:
+  Limite inferior: -0.5000
+  Limite superior: 11.5000
+  Outliers inferiores: 0
+  Outliers superiores: 293
+  Total: 293
+  Percentual: 2.34%
+
+Product_Reviews_Written:
+  Limite inferior: -3.5000
+  Limite superior: 8.5000
+  Outliers inferiores: 0
+  Outliers superiores: 255
+  Total: 255
+  Percentual: 2.04%
+
+Social_Media_Engagement_Score:
+  Limite inferior: -22.5000
+  Limite superior: 78.3000
+  Outliers inferiores: 0
+  Outliers superiores: 159
+  Total: 159
+  Percentual: 1.27%
+
+Mobile_App_Usage:
+  Limite inferior: -3.5000
+  Limite superior: 41.3000
+  Outliers inferiores: 0
+  Outliers superiores: 169
+  Total: 169
+  Percentual: 1.35%
+
+Payment_Method_Diversity:
+  Limite inferior: 0.5000
+  Limite superior: 4.5000
+  Outliers inferiores: 0
+  Outliers superiores: 641
+  Total: 641
+  Percentual: 5.13%
+
+Lifetime_Value:
+  Limite inferior: -846.3813
+  Limite superior: 3499.6888
+  Outliers inferiores: 0
+  Outliers superiores: 414
+  Total: 414
+  Percentual: 3.31%
+
+Credit_Balance:
+  Limite inferior: -1101.3750
+  Limite superior: 4931.6250
+  Outliers inferiores: 0
+  Outliers superiores: 144
+  Total: 144
+  Percentual: 1.15%
+
