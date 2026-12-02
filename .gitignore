@@ -2,6 +2,6 @@ venv/
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-data/raw/*.csv
-data/processed/*.csv
-models/*.joblib
+data/raw/
+data/processed/
+models/

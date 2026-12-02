@@ -1,0 +1,4 @@
+experimento,exp_label,quantidade_features,melhor_k,silhouette_treino,silhouette_teste,davies_bouldin_teste,calinski_harabasz_teste,ari_media,ari_std
+A_todas_features,Exp A (Todas),23,2,0.948376926661229,0.9636164206865458,0.15795349379571041,8286.463700195514,1.0,0.0
+B_correlacao_abs_ge_015,Exp B (|r| >= 0.15),13,2,0.2910979052537447,0.2937618748519093,1.3292050935637265,6219.886946023882,0.9974267591095101,0.0021849346716215257
+C_features_comportamentais,Exp C (Comportamental),14,2,0.9619741243387583,0.9732055044671845,0.14996187992267826,14538.421164155969,1.0,0.0

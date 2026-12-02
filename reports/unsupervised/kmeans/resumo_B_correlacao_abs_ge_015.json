@@ -1,0 +1,12 @@
+{
+    "experimento": "B_correlacao_abs_ge_015",
+    "exp_label": "Exp B (|r| >= 0.15)",
+    "quantidade_features": 13,
+    "melhor_k": 2,
+    "silhouette_treino": 0.2910979052537447,
+    "silhouette_teste": 0.2937618748519093,
+    "davies_bouldin_teste": 1.3292050935637265,
+    "calinski_harabasz_teste": 6219.886946023882,
+    "ari_media": 0.9974267591095101,
+    "ari_std": 0.0021849346716215257
+}

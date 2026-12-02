@@ -1,0 +1,12 @@
+{
+    "experimento": "A_todas_features",
+    "exp_label": "Exp A (Todas)",
+    "quantidade_features": 23,
+    "melhor_k": 2,
+    "silhouette_treino": 0.948376926661229,
+    "silhouette_teste": 0.9636164206865458,
+    "davies_bouldin_teste": 0.15795349379571041,
+    "calinski_harabasz_teste": 8286.463700195514,
+    "ari_media": 1.0,
+    "ari_std": 0.0
+}
